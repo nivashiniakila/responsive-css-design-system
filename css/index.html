@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayantrix Student Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">AYANTRIX</div>
+
+    <nav class="navbar">
+      <a href="#" class="active">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#tasks">Tasks</a>
+      <a href="#profile">Profile</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <section style="margin-top:30px;">
+      <h1>My Learning Dashboard</h1>
+      <p class="text-muted">
+        Welcome back, Nivashini!
+      </p>
+    </section>
+
+    <!-- Statistics -->
+    <section class="grid">
+
+      <div class="card">
+        <h3>Active Courses</h3>
+        <h1 class="text-primary">04</h1>
+        <p class="text-muted">Currently learning</p>
+      </div>
+
+      <div class="card">
+        <h3>Completed Tasks</h3>
+        <h1 style="color:green;">18</h1>
+        <p class="text-muted">Successfully completed</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending Tasks</h3>
+        <h1 style="color:orange;">06</h1>
+        <p class="text-muted">Tasks remaining</p>
+      </div>
+
+    </section>
+
+    <!-- Task Section -->
+    <section id="tasks" style="margin-top:30px;">
+      <h2>Today's Task</h2>
+
+      <div class="card">
+        <span class="badge badge-warning">
+          Not Submitted
+        </span>
+
+        <h2 style="margin-top:15px;">
+          Create a Responsive CSS Design System
+        </h2>
+
+        <p class="text-muted">
+          Full Stack Development · Beginner Level
+        </p>
+
+        <p>
+          Create reusable CSS styles using custom properties
+          for colours, typography, spacing, buttons and cards.
+          Make the design responsive for mobile, tablet and desktop.
+        </p>
+
+        <p><strong>Due Date:</strong> 16 December 2026</p>
+        <p><strong>Maximum Marks:</strong> 100</p>
+
+        <button class="btn btn-primary">
+          Start Task
+        </button>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" style="margin-top:30px;">
+      <h2>My Courses</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>HTML & CSS</h3>
+          <p>Frontend Development</p>
+          <div class="progress">
+            <div class="progress-bar" style="width:80%;"></div>
+          </div>
+          <p>80% Completed</p>
+        </div>
+
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>Programming Fundamentals</p>
+          <div class="progress">
+            <div class="progress-bar" style="width:60%;"></div>
+          </div>
+          <p>60% Completed</p>
+        </div>
+
+        <div class="card">
+          <h3>Database</h3>
+          <p>Database Management</p>
+          <div class="progress">
+            <div class="progress-bar" style="width:75%;"></div>
+          </div>
+          <p>75% Completed</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile" style="margin-top:30px;">
+      <h2>My Profile</h2>
+      <div class="card">
+        <h3>Nivashini G</h3>
+        <p>Student ID: STU-2026-4D3F3157</p>
+        <p>Course: Full Stack Development</p>
+        <span class="badge badge-success">Training Student</span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top:40px; padding:20px; text-align:center;">
+      <p class="text-muted">
+        © 2026 Ayantrix Solutions. All Rights Reserved.
+      </p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
